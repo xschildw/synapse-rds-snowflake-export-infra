@@ -13,7 +13,7 @@ import { RDSClient, DescribeExportTasksCommand } from '@aws-sdk/client-rds';
 const s3 = new S3Client({});
 const rds = new RDSClient({});
 
-const MAX_PARTS = 5000;
+const MAX_PARTS = 10000;
 const FIVE_GIB = 5 * 1024 * 1024 * 1024;
 const MULTIPART_CHUNK = 512 * 1024 * 1024;
 const COPY_CONCURRENCY = 10;
